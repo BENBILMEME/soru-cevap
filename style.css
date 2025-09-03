@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 20px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.card, .login-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  margin: 20px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  animation: fadeInUp 0.8s forwards;
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+button {
+  background: #e94560;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  background: #ff2e63;
+  transform: scale(1.05);
+}
+
+.warning {
+  font-size: 0.9rem;
+  color: #ff8c8c;
+  margin-bottom: 10px;
+}
+
+.admin-panel {
+  margin: 40px 0;
+  width: 90%;
+  max-width: 600px;
+  display: none;
+}
+
+.question {
+  background: rgba(255,255,255,0.1);
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question b { margin-right: 5px; }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Soru & Cevap Sistemi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h1>Soru & Cevap Platformu</h1>
+
+  <!-- Kullanıcı formu -->
+  <div class="card" id="userCard">
+    <label>İsim:</label>
+    <input type="text" id="name" placeholder="Adınızı giriniz">
+    <label>Sorunuz:</label>
+    <textarea id="question" rows="4" placeholder="Sorunuzu yazınız..."></textarea>
+    <div class="warning">UYARI: Sorunuzu cevaplayabilmem için isminizin olması gerekiyor.</div>
+    <button onclick="submitQuestion()">Soruyu Gönder</button>
+  </div>
+
+  <!-- Admin giriş -->
+  <div class="login-card" id="loginCard">
+    <h2>Admin Girişi</h2>
+    <label>Şifre:</label>
+    <input type="password" id="adminPass" placeholder="Şifre">
+    <button onclick="adminLogin()">Giriş Yap</button>
+  </div>
+
+  <!-- Admin panel -->
+  <div class="admin-panel" id="adminPanel">
+    <h2>Admin Paneli</h2>
+    <div id="questionsList"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
